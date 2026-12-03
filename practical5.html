@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>College Event Page</title>
+
+    <style>
+        body {
+            font-family: "Times New Roman", serif;
+            width: 80%;
+            margin: 30px auto;
+            border: 1px solid gray;
+            color: black;
+        }
+
+        header {
+            background-color: pink;
+            text-align: center;
+            padding: 10px;
+            border: 1px solid gray;
+        }
+
+        header h2 {
+            font-size: 22px;
+            margin: 0;
+        }
+
+        nav {
+            text-align: center;
+            padding: 5px;
+            border: 1px solid gray;
+            background-color: #fff5f5;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        td, th {
+            border: 1px solid gray;
+            padding: 5px;
+        }
+
+        .about {
+            background-color: #fff9c4;
+            width: 50%;
+            height: 170px;
+        }
+
+        .anthem {
+            background-color: #e3f2fd;
+            text-align: center;
+            width: 50%;
+        }
+
+        .gallery {
+            background-color: red;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .gallery img {
+            width: 23%;
+            height: 70px;
+            margin: 2px;
+            object-fit: cover;
+        }
+
+        .video {
+            background-color: #e8f5e9;
+            text-align: center;
+            width: 50%;
+            height: 150px;
+        }
+
+        .schedule {
+            background-color: #f3e5f5;
+            width: 50%;
+            height: 150px;
+        }
+
+        .upcoming {
+            padding: 10px;
+        }
+
+        .upcoming table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .upcoming th {
+            background-color: #fce4ec;
+            text-align: center;
+        }
+
+        .upcoming td,
+        .upcoming th {
+            border: 2px solid gray;
+            padding: 2px;
+        }
+
+        footer {
+            background-color: pink;
+            text-align: center;
+            padding: 8px;
+            border: 1px solid gray;
+        }
+
+        a {
+            color: blue;
+        }
+    </style>
+</head>
+
+<body id="top">
+
+    <header>
+        <h2>CHITKARA UNIVERSITY - Events Portal</h2>
+    </header>
+
+    <nav>
+        <a href="#about">About</a> |
+        <a href="#gallery">Gallery</a> |
+        <a href="#video">Video</a> |
+        <a href="#audio">Audio</a> |
+        <a href="#upcoming">Upcoming</a> |
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <table>
+        <tr>
+            <td class="about" id="about">
+                <h3>About Our Events</h3>
+
+                <p>
+                    Chitkara University organises technical, cultural
+                    and sports events every year. Events help students
+                    show their talent and work in teams.
+                </p>
+
+                <ul>
+                    <li>Technical: hackathon, coding contest</li>
+                    <li>Cultural: dance, music, drama</li>
+                    <li>Sports: cricket, football, kabaddi</li>
+                </ul>
+            </td>
+
+            <td class="anthem" id="audio">
+                <h3>College Anthem</h3>
+
+                <audio controls>
+                    <source src="Be Intehaan Lofi.mp3" type="audio/mpeg">
+                    Your browser does not support audio.
+                </audio>
+
+                <p>Listen to the college anthem sung at every event.</p>
+            </td>
+        </tr>
+
+        <tr>
+            <td colspan="2" class="gallery" id="gallery">
+                <h3>Photo Gallery</h3>
+
+                <img src="exepphoto.1.png" alt="University event">
+                <img src="exepphoto.2.png" alt="College celebration">
+                <img src="exepphoto.3.png" alt="Convocation ceremony">
+                <img src="exepphoto.4.png" alt="Cultural event">
+            </td>
+        </tr>
+
+        <tr>
+            <td class="sabrina-carpenter-kissing-screen-live-wallpaper.mp4" id="video">
+                <h3>Event Highlights Video</h3>
+
+                <video width="90" height="90" controls>
+                    <source src="sabrina-carpenter-kissing-screen-live-wallpaper.mp4" type="exepvideo.mp4">
+                </video>
+            </td>
+
+            <td class="schedule">
+                <h3>Event Day Schedule</h3>
+
+                <ol>
+                    <li>9:00 AM - Registration</li>
+                    <li>10:00 AM - Inauguration</li>
+                    <li>11:00 AM - Competitions</li>
+                    <li>2:00 PM - Finals</li>
+                    <li>4:30 PM - Prize distribution</li>
+                </ol>
+            </td>
+        </tr>
+
+        <tr>
+            <td colspan="2" class="upcoming" id="upcoming">
+                <h3>Upcoming Events</h3>
+
+                <table>
+                    <tr>
+                        <th>Event</th>
+                        <th>Date</th>
+                        <th>Venue</th>
+                    </tr>
+
+                    <tr>
+                        <td>TechNova Tech Fest</td>
+                        <td>28 Oct 2026</td>
+                        <td>Exploratorium</td>
+                    </tr>
+
+                    <tr>
+                        <td>Sports Meet</td>
+                        <td>12 Nov 2026</td>
+                        <td>Alpha Zone</td>
+                    </tr>
+
+                    <tr>
+                        <td>Cultural Night</td>
+                        <td>25 Nov 2026</td>
+                        <td>Alpha Zone</td>
+                    </tr>
+
+                    <tr>
+                        <td>Hackathon</td>
+                        <td>5 Dec 2026</td>
+                        <td>Einstein Hall</td>
+                    </tr>
+
+                    <tr>
+                        <td>Annual Day</td>
+                        <td>20 Dec 2026</td>
+                        <td>Exploratorium</td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+
+    <footer id="contact">
+        <p>
+            Email: events@sunrisecollege.edu |
+            Phone: 0161-2345678
+            <br>
+
+            <a href="https://www.w3schools.com/html/html_images.asp">
+                HTML img Reference
+            </a> |
+
+            <a href="https://www.w3schools.com/html/html5_video.asp">
+                HTML video Reference
+            </a> |
+
+            <a href="#top">Back to top</a>
+        </p>
+    </footer>
+
+</body>
+</html>
